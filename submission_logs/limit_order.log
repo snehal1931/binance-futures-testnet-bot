@@ -1,0 +1,8 @@
+# Replace this sample with real sanitized log after executing an actual Binance Futures Testnet order.
+# Ensure no real API secret, full API key, signature, or .env content is included.
+
+2024-05-08 10:05:00,000 - trading_bot - INFO - Starting SELL LIMIT order for ETHUSDT...
+2024-05-08 10:05:00,050 - trading_bot - DEBUG - GET https://testnet.binancefuture.com/fapi/v1/time
+2024-05-08 10:05:00,100 - trading_bot - DEBUG - POST https://testnet.binancefuture.com/fapi/v1/order with params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.1', 'newOrderRespType': 'RESULT', 'price': '3500.00', 'timeInForce': 'GTC', 'timestamp': 1715155500000, 'recvWindow': 5000, 'signature': '***'}
+2024-05-08 10:05:00,105 - trading_bot - DEBUG - Using API Key: ABCD...WXYZ
+2024-05-08 10:05:00,200 - trading_bot - INFO - Order successfully placed. Status: NEW.
